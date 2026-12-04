@@ -1,241 +1,83 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="en">
 
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Portofolio pribadi mahasiswa Informatika">
-
   <title>Portofolio | Muhamad Levi Firmansyah</title>
-
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-  <link
-    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
-    rel="stylesheet">
-
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Public+Sans:wght@400;600&display=swap">
   <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-  <!-- NAVBAR -->
-  <header class="header">
-    <nav class="container nav">
 
-      <a href="#home" class="brand">
-        N<span>.dev</span>
-      </a>
-
-      <div class="nav-links">
-        <a href="#home">Beranda</a>
-        <a href="#about">Tentang</a>
-        <a href="#skills">Keahlian</a>
-        <a href="#projects">Proyek</a>
-        <a href="#contact">Kontak</a>
-      </div>
-
+  <header class="site-header">
+    <nav class="nav" aria-label="Navigasi utama">
+      <a class="nav__brand" href="#top">NA</a>
+      <ul class="nav__list">
+        <li><a href="#tentang">Tentang</a></li>
+        <li><a href="#proyek">Proyek</a></li>
+        <li><a href="#keahlian">Keahlian</a></li>
+        <li><a href="#kontak">Kontak</a></li>
+      </ul>
     </nav>
+
+    <div class="hero" id="top">
+      <div class="hero_text">
+        <h1>Muhamad Levi Firmansyah</h1>
+        <p clas="hero_role">Web developer yang 
+          membuat situs cepat dan mudah dipakai.</p>
+          <a class="button" href="#kontak">Hubungi saya</a>
+          <img clas="herop-photo" src="images/profil-sy.svg" alt="Foto profil Muhamad levi"
+          width="320" height="400">
+    </div>
   </header>
 
   <main>
-
-    <!-- HERO -->
-    <section class="hero" id="home">
-
-      <div class="container hero-content">
-
-        <div class="hero-text">
-
-          <p class="eyebrow">
-            ● Terbuka untuk kolaborasi
-          </p>
-
-          <h1>
-            Membangun pengalaman digital yang
-            <span>bermakna.</span>
-          </h1>
-
-          <p class="description">
-            Halo, saya <strong>Muhamad Levi Firmansyah</strong>,
-            mahasiswa Informatika yang senang mengubah ide
-            menjadi desain dan website yang sederhana,
-            cepat, serta mudah digunakan.
-          </p>
-
-          <div class="hero-buttons">
-            <a href="#projects" class="btn primary">
-              Lihat Proyek ↗
-            </a>
-
-            <a href="#contact" class="btn secondary">
-              Mari Terhubung
-            </a>
-          </div>
-
-          <div class="hero-info">
-
-            <div>
-              <h3>01</h3>
-              <p>Portofolio</p>
-            </div>
-
-            <div>
-              <h3>03+</h3>
-              <p>Proyek Selesai</p>
-            </div>
-
-            <div>
-              <h3>2026</h3>
-              <p>Mahasiswa Informatika</p>
-            </div>
-
-          </div>
-
-        </div>
-
-        <div class="hero-card">
-
-          <div class="card-top">
-            <span>PORTFOLIO / 01</span>
-            <span>✦</span>
-          </div>
-
-          <div class="avatar">N</div>
-
-          <div class="card-bottom">
-            <h3>Creative Developer</h3>
-            <p>Design • Technology • Creativity</p>
-          </div>
-
-        </div>
-
-      </div>
-
+    <section class="section" id="tentang">
+    <h2>Tentang saya</h2>
+    <P>Halo, saya Muhamad Levi Firmansyah. Saya seorang mahasiswa semester 1 di Universitas Pasundan,
+      Saya senang mempelajari tentang web developer, meskipun saya masih ditahap belajar,
+      saya sudah membuat beberapa website sederhana sesuai dengan yang
+      pernah saya pelajari dan saya ulik.
+    </P>
+    <p>Diluar perkuliahan, saya belajar desain antarmuka dan menulis catatan
+      teknis, saya juga sangat senang mempelajari tentang web developer
+      saat diluar perkuliahan.
+    </p>
     </section>
 
-    <!-- ABOUT -->
-    <section class="section" id="about">
-
-      <div class="container about">
-
-        <div class="section-title">
-          <span>01 / TENTANG SAYA</span>
-          <h2>Belajar, membuat, dan terus <span>bertumbuh.</span></h2>
-        </div>
-
-        <div class="about-text">
-
-          <p>
-            Saya adalah mahasiswa Informatika yang tertarik
-            pada perpaduan antara teknologi, desain, dan
-            cara manusia berinteraksi dengan produk digital.
+    <section class="section" id="proyek">
+      <h2>Proyek</h2>
+      <div class="project">
+        <article class="project">
+          <img src="images/yorkke.svg" alt="Tampilan situs toko ikan chana"
+          width="600" height="400" loading="lazy">
+          <h3>Situs Toko Ikan Chana</h3>
+          <p>Katalog menu dan pilihan ikan chana untuk toko ikan chana di bandung.
           </p>
-
-          <p>
-            Portofolio ini dibuat untuk memperkenalkan
-            proses belajar dan karya yang telah saya kerjakan.
-            Saya percaya hasil terbaik lahir dari rasa ingin
-            tahu dan kemauan untuk terus mencoba hal baru.
-          </p>
-
-        </div>
+        </article>  
+        <article class="project">
+          <img src="images/feast.svg" alt="Tampilan situs band feast"
+          width="600" height="400" loading="lazy">
+          <h3>Situs Band Feast</h3>
+          <p>Situs band feast yang menampilkan profil band, dan juga lagunya.
+            </p> 
+        </article>
+        <article class="project">
+        <img src="images/wien2.svg" alt="Tampilas situs adidas"
+        width="600" height="400" loading="lazy">
+        <h3>Situs Adidas</h3>
+        <p>Situs adidas buatan saya yang menampilkan seri wien, ukuran, dan juga
+          katalog keranjang belanja.
+        </p>
 
       </div>
-
     </section>
+  </main>
+</body>
 
-    <!-- SKILLS -->
-    <section class="section skills" id="skills">
-
-      <div class="container">
-
-        <div class="section-title">
-          <span>02 / KEAHLIAN</span>
-          <h2>Ide menjadi <span>nyata.</span></h2>
-        </div>
-
-        <div class="skills-grid">
-
-          <article class="skill-card">
-            <div class="skill-icon">✦</div>
-
-            <h3>Web Development</h3>
-
-            <p>
-              Membuat website responsif menggunakan
-              HTML, CSS, dan teknologi web lainnya.
-            </p>
-
-            <div class="tags">
-              <span>HTML</span>
-              <span>CSS</span>
-            </div>
-          </article>
-
-          <article class="skill-card featured">
-            <div class="skill-icon">◌</div>
-
-            <h3>UI / UX Design</h3>
-
-            <p>
-              Merancang tampilan website yang menarik,
-              rapi, dan mudah digunakan.
-            </p>
-
-            <div class="tags">
-              <span>Figma</span>
-              <span>Wireframe</span>
-            </div>
-          </article>
-
-          <article class="skill-card">
-            <div class="skill-icon">⌁</div>
-
-            <h3>Problem Solving</h3>
-
-            <p>
-              Mencari solusi dari permasalahan
-              melalui pemikiran logis dan kreatif.
-            </p>
-
-            <div class="tags">
-              <span>Research</span>
-              <span>Testing</span>
-            </div>
-          </article>
-
-          <!--PROJECT-->
-          <section clas="section" id="project">
-
-            <div class="container">
-
-              <div class="section-title">
-                <span>03 / PROYEK</span>
-                <h2>Beberapa hal yang <span>pernah saya kerjakan.</span></h2>
-              </div>
-
-              <div class="project-grid">
-
-                <article class="project-card">
-
-                  <div class="project-image project-one">
-                    <span>01 / WEB DESIGN</span>
-                    <div class="mockup">
-                      <h2>kopi.</h2>
-                      <p>enjoy your coffee</p>
-                      <div class="mockup-line"></div>
-                      <div class="mockup-button">Explore</div>
-                      
-                    </div>
-                  </div>
-                </article>
-              </div>
-            </div>
-          </section>
-        </div>
-
-      </div>
-
-    </section>
+</html>

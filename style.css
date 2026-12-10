@@ -1,0 +1,99 @@
+/*--Variable--*/
+:root {
+    --color-background: #12141a;
+    --surface-color: #1c1f29;
+    --color-text: #ece8df;
+    --color-muted: #a3a8b5;
+    --color-main: #d4af6a;
+    --color-accent: #8c6f3d;
+    --color-border: #2c303d;
+    --font-heading: "Bricolage Grotesque", Arial, sans-serif;
+    --font-main: "Public Sans", Arial, sans-serif;
+}
+
+/*--Gaya dasar Hpnya--*/
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0 auto;
+    padding: 0 20px;
+    max-width: 1000px;
+    font-family: var(--font-main);
+    color: var(--color-text);
+    background-color: var(--color-background);
+    line-height: 1.7;
+}
+
+h1,
+h2,
+h2 {
+    font-family: var(--font-heading);
+    line-height: 1.15;
+}
+
+h1 {
+    font-size: 2.6rem;
+    margin: 0 0 15px;
+}
+
+h2 {
+    font-size: 1.8rem;
+    margin: 0 0 25px;
+    display: inline-block;
+    border-bottom: 5px solid var(--color-accent);
+}
+
+h3 {
+    font-size: 1.25rem;
+    margin: 0 0 8px;
+}
+
+a {
+    color: var(--color-main);
+}
+
+img {
+    max-width: 100%;
+}
+
+ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+/*--Navigasi bagian atas--*/
+nav {
+    padding: 18px 0;
+    border-bottom: 1px solid var(--color-border);
+}
+
+nav > a {
+    font-family: var(--font-heading);
+    font-size: 1.4rem;
+    font-weight: 800;
+    text-decoration: none;
+    color: var(--color-text);
+}
+
+nav ul {
+    margin-top: 8px;
+}
+
+nav li {
+    display: inline-block;
+    margin-right: 18px;
+}
+
+nav li a {
+    font-weight: 600;
+    text-decoration: none;
+    color: var(--color-text);
+}
+
+nav li a:hover {
+    color: var(--color-main);
+    border-bottom: 3px solid var(--color-accent);
+}

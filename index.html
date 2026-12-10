@@ -5,19 +5,17 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Portofolio | Muhamad Levi Firmansyah</title>
-  <meta name="description" conten="Portofolio Muhamad Levi Firmansah, Mahasiswa Universitas Pasundan
-  yang belajar web development. Lihat Proyek, Keahlian dan Kontak saya.">
+  <meta name="description" content="Portofolio Muhamad Levi Firmansyah, mahasiswa Universitas Pasundan yang belajar web development. Lihat proyek, keahlian, dan kontak saya.">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Public+Sans:wght@400;600&display=swap">
   <link rel="stylesheet" href="style.css">
-</head>
+  </head>
 <body>
 
-
-  <header class="site-header">
-    <nav class="nav" aria-label="Navigasi utama">
+  <header>
+    <nav aria-label="Navigasi utama">
       <a href="#top">ML</a>
       <ul>
         <li><a href="#tentang">Tentang</a></li>
@@ -28,54 +26,66 @@
     </nav>
 
     <div class="hero" id="top">
+      <div class="hero-text">
+        <p class="label">Halo, saya</p>
         <h1>Muhamad Levi Firmansyah</h1>
         <p>Web developer yang 
           membuat situs cepat dan mudah dipakai.</p>
           <a class="button" href="#kontak">Hubungi saya</a>
-          <img src="images/profil-sy.svg" alt="Foto profil Muhamad levi"
+        </div>
+        <img src="images/profil-sy.svg" alt="Foto profil Muhamad levi"
           width="320" height="400">
     </div>
   </header>
 
   <main>
-    <section class="section" id="tentang">
+    <section id="tentang">
     <h2>Tentang saya</h2>
-    <P>Halo, saya Muhamad Levi Firmansyah. Saya seorang mahasiswa semester 1 di Universitas Pasundan,
-      Saya senang mempelajari tentang web developer, meskipun saya masih ditahap belajar,
-      saya sudah membuat beberapa website sederhana sesuai dengan yang
-      pernah saya pelajari dan saya ulik.
-    </P>
-    <p>Diluar perkuliahan, saya belajar desain antarmuka dan menulis catatan
-      teknis, saya juga sangat senang mempelajari tentang web developer
-      saat diluar perkuliahan.
-    </p>
+    <div class="about">
+      <div class="about-tet">
+        <P>Halo, saya Muhamad Levi Firmansyah. Saya seorang mahasiswa semester 1 di Universitas Pasundan,
+        Saya senang mempelajari tentang web developer, meskipun saya masih ditahap belajar,
+        saya sudah membuat beberapa website sederhana sesuai dengan yang
+        pernah saya pelajari dan saya ulik.
+      </P>
+       <p>Diluar perkuliahan, saya belajar desain antarmuka dan menulis catatan
+        teknis, saya juga sangat senang mempelajari tentang web developer
+        saat diluar perkuliahan.
+      </p>
+      </div>
     </section>
 
-    <section class="section" id="proyek">
+    <section id="proyek">
       <h2>Proyek</h2>
       <div class="projects">
         <article>
           <img src="images/yorke.svg" alt="Tampilan situs toko ikan chana"
           width="600" height="400" loading="lazy">
+          <div class="card-body">
           <h3>Situs Toko Ikan Chana</h3>
           <p>Katalog menu dan pilihan ikan chana untuk toko ikan chana di bandung.</p>
           <a href="https://github.com/muhamadlevi76-dot/web-saya/tree/main/web.ikan" target="_blank" rel="noopener noreferrer">
-            GitHub Web Ikan
-          </a>
+            GitHub Web Ikan</a>
+          </div>
         </article>  
-        <article class="projects">
+
+        <article>
           <img src="images/feast.svg" alt="Tampilan situs band feast"
           width="600" height="400" loading="lazy">
+          <div class="card-body">
           <h3>Situs Band Feast</h3>
           <p>Situs band feast yang menampilkan profil band, dan juga lagunya.
             </p> 
           <a href="https://github.com/muhamadlevi76-dot/web-saya/tree/main/web.feast" target="_blank" rel="noopener noreferrer">
           GitHub Web .Feast
           </a>
+          </div>
         </article>
-        <article class="projects">
+
+        <article>
         <img src="images/wien2.svg" alt="Tampilas situs adidas"
         width="600" height="400" loading="lazy">
+        <div class="card-body">
         <h3>Situs Adidas</h3>
         <p>Situs adidas buatan saya yang menampilkan seri wien, ukuran, dan juga
           katalog keranjang belanja.
@@ -83,7 +93,8 @@
         <a href="https://github.com/muhamadlevi76-dot/web-saya/tree/main/web.adidas" target="_blank" rel="noopener noreferrer">
           Github Web Adidas
         </a>
-        </article>
+        </div>
+      </article>
       </div>
     </section>
 
@@ -97,7 +108,7 @@
     </ul>
   </section>
 
-  <section id="kontak">
+  <section id="kontak" class="contact">
     <h2>Kontak</h2>
     <p>Punya proyek atau ingin mengobrol? Kirim email, saya balas dua hari kerja.
     </p>
@@ -109,9 +120,11 @@
       <li><a href="https://www.instagram.com/_mhmddleviii" target="_blank" rel="noopener noreferrer">Instagram</a></li>
     </ul>
   </section>
+  </main>
+
   <footer class="site-footer">
     <p>&copy; 2026 Muhamad Levi Firmansyah. Dibuat di Bandung.</p>
   </footer>
-</body>
 
+</body>
 </html>

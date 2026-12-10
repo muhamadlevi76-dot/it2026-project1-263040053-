@@ -34,10 +34,11 @@ itw2026_project1_[nim]/
 ├── index.html
 ├── style.css
 ├── img/
-│   ├── profile.webp
-│   ├── project-1.webp
-│   ├── project-2.webp
-│   └── project-3.webp
+│   ├── favicon.svg
+│   ├── feast.svg
+│   ├── profil.svg
+│   ├── wien.svg
+│   ├── yorke.svg
 └── README.md
 ```
 

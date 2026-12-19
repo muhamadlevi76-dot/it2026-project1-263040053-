@@ -195,5 +195,46 @@ article img {
 .card-link {
     font-weight: 600;
     text-decoration: none;
-    border-bottom: 2p solid #8c6f3d;
+    border-bottom: 2px solid #8c6f3d;
 }
+
+/*keahlian*/
+
+.skills li {
+    display: inline-block;
+    margin: 0 8px 10px 0;
+    padding: 8px 20px;
+    background-color: #1c1f29;
+    border: 2px solid #d4af6a;
+    border-radius: 30px;
+    font-weight: 600;
+    color: #d4af6a;
+}
+
+/*kontak*/
+
+.contact {
+    margin-bottom: 40px;
+    padding: 35px 25px;
+    background-color: #1c1f29;
+    border: 1px solid #8c6f3d;
+    border-radius: 18px;
+}
+
+.contact h2 {
+    margin-bottom: 40px;
+    padding: 35px 25px;
+    background-color: #1c1f29;
+    border: 1px solid #8c6f3d;
+    border-radius: 18px;
+}
+
+.contact .links li {
+    display: inline-block;
+    margin-right: 18px;
+}
+
+.contact.links a {
+color: #ece8df;
+}
+
